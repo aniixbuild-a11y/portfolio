@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Medi-Caps TV</title><desc id="desc">Medi-Caps University campus media title card.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#21194a"/><stop offset=".56" stop-color="#493477"/><stop offset="1" stop-color="#a92e59"/></linearGradient><radialGradient id="glow"><stop stop-color="#ff9c79" stop-opacity=".55"/><stop offset="1" stop-color="#ff9c79" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="900" fill="url(#bg)"/><circle cx="990" cy="120" r="370" fill="url(#glow)"/><path d="M0 690 380 420l210 142 210-192 400 270v260H0z" fill="#17152c" opacity=".38"/>
+<g transform="translate(292 246)"><path d="M0 60 96 0l95 60v162L95 280 0 222z" fill="none" stroke="#f7f4ff" stroke-width="13"/><path d="m30 68 65-42 65 42v50l-65 42-65-42zm0 90 65 42 65-42v43l-65 42-65-42z" fill="#f7f4ff" opacity=".9"/><path d="m30 68 65 42 65-42M95 110v50" fill="none" stroke="#493477" stroke-width="7"/></g>
+<g fill="none" stroke="#f7f4ff" stroke-width="11" stroke-linecap="round"><path d="M720 285q22-40 0-80m45 80q22-40 0-80"/><path d="M765 326h48"/></g><circle cx="846" cy="262" r="20" fill="#e54555"/>
+<text x="600" y="620" text-anchor="middle" font-family="Arial,sans-serif" font-size="90" font-weight="700" letter-spacing="-3" fill="#fff">MEDI-CAPS <tspan fill="#ffc7ad">TV</tspan></text>
+<text x="600" y="686" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="600" letter-spacing="10" fill="#e5ddf6">CAMPUS STORIES · INDORE</text>
+<path d="M470 750h260" stroke="#fff" stroke-opacity=".48" stroke-width="2"/><circle cx="600" cy="750" r="5" fill="#ff9c79"/>
+</svg>

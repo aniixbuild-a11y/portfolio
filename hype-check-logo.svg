@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" role="img" aria-labelledby="title desc">
+<title id="title">Hype Check</title><desc id="desc">Hype Check news logo in black, white and red.</desc>
+<rect width="1080" height="1080" fill="#080808"/><circle cx="540" cy="540" r="522" fill="#f8f7f4"/>
+<g fill="#101010"><path d="M342 270h116v145h162V270h116v360l-73 62-43-62H342z"/><path d="M354 409h309c24 0 40 17 40 39v76c0 22-16 39-40 39H354c-40 0-70-31-70-77s30-77 70-77z" fill="#f8f7f4" stroke="#101010" stroke-width="11"/><rect x="322" y="438" width="70" height="58" rx="5"/><path d="M414 444h172v11H414zm0 27h172v11H414zm0 27h116v11H414z"/></g>
+<circle cx="696" cy="268" r="29" fill="#d92736" stroke="#f8f7f4" stroke-width="9"/><path d="M696 203v-26m39 40 20-21m-3 60 29-5" fill="none" stroke="#101010" stroke-width="11" stroke-linecap="round"/>
+<text x="540" y="730" text-anchor="middle" font-family="Arial,sans-serif" font-size="94" font-weight="700" letter-spacing="-5"><tspan fill="#101010">Hype</tspan><tspan fill="#d92736">check</tspan><tspan fill="#101010">.</tspan></text>
+<text x="540" y="795" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="9" fill="#333">NEWS THAT <tspan fill="#d92736">HITS</tspan> DIFFERENT.</text>
+<path d="M420 840h95m50 0h95" stroke="#171717" stroke-width="2"/><circle cx="540" cy="840" r="5" fill="#d92736"/>
+</svg>
